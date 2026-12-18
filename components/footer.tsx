@@ -13,7 +13,7 @@ export function FooterText({
 			)}
 			{...props}
 		>
-			<ExternalLink href="https://x.com/0xsoko">0xSoko</ExternalLink>
+			<ExternalLink href="https://x.com/markeljan">markeljan</ExternalLink>
 			<div className="hidden sm:inline">•</div>
 			<ExternalLink href="https://github.com/markeljan/stxgpt">
 				Github
